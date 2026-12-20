@@ -1,0 +1,18 @@
+uji,harapan,teramati,ci_lo,ci_hi,galat_relatif_persen,lulus,keterangan
+M/M/1: Wq = rho/(mu-lambda),35.7143,35.5716,34.4497,36.6934,-0.3996,True,"lambda=0.05, mu=0.07, T=100000, warmup=10000, reps=100, CI 99%"
+M/M/1: Lq = rho^2/(1-rho),1.7857,1.7803,1.7214,1.8392,-0.3042,True,"lambda=0.05, mu=0.07, T=100000, warmup=10000, reps=100, CI 99%"
+M/M/1: utilisasi = rho,0.7143,0.7114,0.7073,0.7155,-0.4046,True,"lambda=0.05, mu=0.07, T=100000, warmup=10000, reps=100, CI 99%"
+Hukum Little: Lq = lambda x Wq,1.7786,1.7803,,,0.0958,True,toleransi galat relatif 5%
+M/G/1 (PK): Wq = lambda E[S^2] / (2(1-rho)),20.0606,19.9031,19.4538,20.3525,-0.7847,True,"S empiris Selasa-S3 Karcis, rho=0.70, T=100000, reps=100, CI 99%"
+M/G/1: utilisasi = rho,0.7,0.6993,0.696,0.7026,-0.0992,True,CI 99%
+Invarian: arrival <= start <= end,1.0,1.0,,,,True,N=1109
+Invarian: end - start = waktu layanan terambil,1.0,1.0,,,,True,
+Invarian: tidak ada dua layanan bertumpuk pada satu jalur,1.0,1.0,,,,True,
+Invarian: disiplin FIFO per jalur,1.0,1.0,,,,True,
+Konservasi: semua kendaraan terlayani,1.0,1.0,,,,True,
+Akuntansi: total waktu sibuk = total waktu layanan,16441.7,16441.7,,,,True,identitas deterministik
+Sampler: E[S] sampel = E[S] analitik (eksponensial),14.2857,14.2855,14.2595,14.3115,-0.0015,True,"2 juta tarikan, CI 99%"
+Sampler: E[S] sampel = E[S] analitik (empiris Selasa-S3 Karcis),15.5158,15.517,15.5077,15.5263,0.008,True,"2 juta tarikan, CI 99%"
+Determinisme: seed sama menghasilkan jejak identik,1.0,1.0,,,,True,
+CRN: input acak identik antar skenario,1.0,1.0,,,,True,
+Kedatangan: E[N] = lambda T,180.0,180.06,178.1356,181.9844,0.0333,True,"400 replikasi, CI 99%"

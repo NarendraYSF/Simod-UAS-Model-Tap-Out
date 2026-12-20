@@ -1,0 +1,73 @@
+sel,mult,metrik,perbandingan,n_rep,selisih_rata2,ci95,signifikan,proporsi_rep_a_lebih_kecil
+Selasa-S1,1.0,Wq_mean,Full RFID - As-Is,500,-2.1976,0.0721,True,1.0
+Selasa-S1,1.0,Wq_p95,Full RFID - As-Is,500,-12.0205,0.3773,True,1.0
+Selasa-S1,1.0,W_mean,Full RFID - As-Is,500,-1.861,0.0703,True,1.0
+Selasa-S1,1.0,Lq_avg,Full RFID - As-Is,500,-0.0713,0.0026,True,1.0
+Selasa-S1,1.0,Wq_mean,Full Karcis - As-Is,500,-2.357,0.0755,True,1.0
+Selasa-S1,1.0,Wq_p95,Full Karcis - As-Is,500,-13.1145,0.3674,True,1.0
+Selasa-S1,1.0,W_mean,Full Karcis - As-Is,500,-2.5468,0.0767,True,1.0
+Selasa-S1,1.0,Lq_avg,Full Karcis - As-Is,500,-0.0765,0.0028,True,1.0
+Selasa-S1,1.0,Wq_mean,Full RFID - Full Karcis,500,0.1594,0.0124,True,0.082
+Selasa-S1,1.0,Wq_p95,Full RFID - Full Karcis,500,1.094,0.1412,True,0.204
+Selasa-S1,1.0,W_mean,Full RFID - Full Karcis,500,0.6858,0.0224,True,0.002
+Selasa-S1,1.0,Lq_avg,Full RFID - Full Karcis,500,0.0052,0.0004,True,0.082
+Selasa-S2,1.0,Wq_mean,Full RFID - As-Is,500,-2.1153,0.1328,True,0.944
+Selasa-S2,1.0,Wq_p95,Full RFID - As-Is,500,-6.7178,0.7378,True,0.834
+Selasa-S2,1.0,W_mean,Full RFID - As-Is,500,1.0774,0.1299,True,0.192
+Selasa-S2,1.0,Lq_avg,Full RFID - As-Is,500,-0.1385,0.0089,True,0.942
+Selasa-S2,1.0,Wq_mean,Full Karcis - As-Is,500,-6.0241,0.1616,True,1.0
+Selasa-S2,1.0,Wq_p95,Full Karcis - As-Is,500,-22.5154,0.8041,True,1.0
+Selasa-S2,1.0,W_mean,Full Karcis - As-Is,500,-7.7011,0.1612,True,1.0
+Selasa-S2,1.0,Lq_avg,Full Karcis - As-Is,500,-0.3971,0.0119,True,1.0
+Selasa-S2,1.0,Wq_mean,Full RFID - Full Karcis,500,3.9089,0.115,True,0.0
+Selasa-S2,1.0,Wq_p95,Full RFID - Full Karcis,500,15.7976,0.5008,True,0.0
+Selasa-S2,1.0,W_mean,Full RFID - Full Karcis,500,8.7784,0.1208,True,0.0
+Selasa-S2,1.0,Lq_avg,Full RFID - Full Karcis,500,0.2586,0.0086,True,0.0
+Selasa-S3,1.0,Wq_mean,Full RFID - As-Is,500,-11.1543,0.4508,True,1.0
+Selasa-S3,1.0,Wq_p95,Full RFID - As-Is,500,-41.5621,2.451,True,1.0
+Selasa-S3,1.0,W_mean,Full RFID - As-Is,500,-12.104,0.4496,True,1.0
+Selasa-S3,1.0,Lq_avg,Full RFID - As-Is,500,-1.6535,0.0709,True,1.0
+Selasa-S3,1.0,Wq_mean,Full Karcis - As-Is,500,-8.5622,0.4206,True,1.0
+Selasa-S3,1.0,Wq_p95,Full Karcis - As-Is,500,-36.109,2.4099,True,0.998
+Selasa-S3,1.0,W_mean,Full Karcis - As-Is,500,-8.016,0.4215,True,1.0
+Selasa-S3,1.0,Lq_avg,Full Karcis - As-Is,500,-1.2663,0.0652,True,1.0
+Selasa-S3,1.0,Wq_mean,Full RFID - Full Karcis,500,-2.5922,0.1027,True,1.0
+Selasa-S3,1.0,Wq_p95,Full RFID - Full Karcis,500,-5.4531,0.4041,True,0.96
+Selasa-S3,1.0,W_mean,Full RFID - Full Karcis,500,-4.088,0.1034,True,1.0
+Selasa-S3,1.0,Lq_avg,Full RFID - Full Karcis,500,-0.3872,0.0164,True,1.0
+Rabu-S1,1.0,Wq_mean,Full RFID - As-Is,500,-1.4855,0.054,True,1.0
+Rabu-S1,1.0,Wq_p95,Full RFID - As-Is,500,-10.7329,0.31,True,1.0
+Rabu-S1,1.0,W_mean,Full RFID - As-Is,500,-1.6396,0.0551,True,1.0
+Rabu-S1,1.0,Lq_avg,Full RFID - As-Is,500,-0.0431,0.0017,True,1.0
+Rabu-S1,1.0,Wq_mean,Full Karcis - As-Is,500,-1.4964,0.0546,True,1.0
+Rabu-S1,1.0,Wq_p95,Full Karcis - As-Is,500,-10.6847,0.3094,True,1.0
+Rabu-S1,1.0,W_mean,Full Karcis - As-Is,500,-1.4305,0.0566,True,0.998
+Rabu-S1,1.0,Lq_avg,Full Karcis - As-Is,500,-0.0435,0.0017,True,1.0
+Rabu-S1,1.0,Wq_mean,Full RFID - Full Karcis,500,0.0109,0.0069,True,0.418
+Rabu-S1,1.0,Wq_p95,Full RFID - Full Karcis,500,-0.0482,0.0924,False,0.27
+Rabu-S1,1.0,W_mean,Full RFID - Full Karcis,500,-0.2091,0.0208,True,0.816
+Rabu-S1,1.0,Lq_avg,Full RFID - Full Karcis,500,0.0003,0.0002,True,0.418
+Rabu-S2,1.0,Wq_mean,Full RFID - As-Is,500,-7.4341,0.2648,True,1.0
+Rabu-S2,1.0,Wq_p95,Full RFID - As-Is,500,-27.8071,1.3674,True,1.0
+Rabu-S2,1.0,W_mean,Full RFID - As-Is,500,-7.7691,0.2651,True,1.0
+Rabu-S2,1.0,Lq_avg,Full RFID - As-Is,500,-0.71,0.0273,True,1.0
+Rabu-S2,1.0,Wq_mean,Full Karcis - As-Is,500,-6.9545,0.2584,True,1.0
+Rabu-S2,1.0,Wq_p95,Full Karcis - As-Is,500,-26.3224,1.3364,True,1.0
+Rabu-S2,1.0,W_mean,Full Karcis - As-Is,500,-6.7447,0.2589,True,1.0
+Rabu-S2,1.0,Lq_avg,Full Karcis - As-Is,500,-0.664,0.0265,True,1.0
+Rabu-S2,1.0,Wq_mean,Full RFID - Full Karcis,500,-0.4796,0.0173,True,1.0
+Rabu-S2,1.0,Wq_p95,Full RFID - Full Karcis,500,-1.4847,0.1102,True,0.954
+Rabu-S2,1.0,W_mean,Full RFID - Full Karcis,500,-1.0244,0.0173,True,1.0
+Rabu-S2,1.0,Lq_avg,Full RFID - Full Karcis,500,-0.046,0.0018,True,1.0
+Rabu-S3,1.0,Wq_mean,Full RFID - As-Is,500,-0.6149,0.0244,True,1.0
+Rabu-S3,1.0,Wq_p95,Full RFID - As-Is,500,-5.5755,0.2592,True,0.966
+Rabu-S3,1.0,W_mean,Full RFID - As-Is,500,-0.2602,0.0274,True,0.778
+Rabu-S3,1.0,Lq_avg,Full RFID - As-Is,500,-0.0302,0.0013,True,1.0
+Rabu-S3,1.0,Wq_mean,Full Karcis - As-Is,500,-0.6479,0.0248,True,1.0
+Rabu-S3,1.0,Wq_p95,Full Karcis - As-Is,500,-5.5979,0.2605,True,0.966
+Rabu-S3,1.0,W_mean,Full Karcis - As-Is,500,-0.8006,0.0274,True,1.0
+Rabu-S3,1.0,Lq_avg,Full Karcis - As-Is,500,-0.0318,0.0013,True,1.0
+Rabu-S3,1.0,Wq_mean,Full RFID - Full Karcis,500,0.033,0.0041,True,0.206
+Rabu-S3,1.0,Wq_p95,Full RFID - Full Karcis,500,0.0224,0.0226,False,0.02
+Rabu-S3,1.0,W_mean,Full RFID - Full Karcis,500,0.5404,0.0137,True,0.0
+Rabu-S3,1.0,Lq_avg,Full RFID - Full Karcis,500,0.0016,0.0002,True,0.206

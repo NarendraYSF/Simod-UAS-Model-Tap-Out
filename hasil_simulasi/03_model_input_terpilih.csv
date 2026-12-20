@@ -1,0 +1,13 @@
+sel,gerbang,n,model_dipilih,jenis,parameter,alasan,rata2_data,rata2_model,selisih_rata2_persen,sd_data,sd_model
+Selasa-S1,Karcis,74,invgauss,parametric,"[0.141931, 0.0, 104.611101]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),14.8476,14.8476,0.0,5.7169,5.5936
+Selasa-S1,RFID,42,gamma,parametric,"[4.140145, 0.0, 3.71059]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),15.3624,15.3624,0.0,7.5496,7.5501
+Selasa-S2,Karcis,156,invgauss,parametric,"[0.193137, 0.0, 64.906642]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),12.5359,12.5359,0.0,5.3744,5.5092
+Selasa-S2,RFID,81,empirical,empirical,,tidak ada kandidat parametrik lolos KS bootstrap: dipakai distribusi empiris,17.4125,17.4125,-0.0,8.0582,8.0083
+Selasa-S3,Karcis,338,invgauss,parametric,"[0.114981, 0.0, 134.942076]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),15.5158,15.5158,0.0,5.1116,5.2612
+Selasa-S3,RFID,195,empirical,empirical,,tidak ada kandidat parametrik lolos KS bootstrap: dipakai distribusi empiris,14.0173,14.0173,0.0,7.6368,7.6172
+Rabu-S1,Karcis,73,gamma,parametric,"[7.431207, 0.0, 1.640988]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),12.1945,12.1945,0.0,4.5178,4.4734
+Rabu-S1,RFID,31,empirical,empirical,,tidak ada kandidat parametrik lolos KS bootstrap: dipakai distribusi empiris,11.9677,11.9677,-0.0,5.7584,5.6648
+Rabu-S2,Karcis,210,gamma,parametric,"[7.997268, 0.0, 1.468966]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),11.7477,11.7477,0.0,4.2022,4.1542
+Rabu-S2,RFID,132,gamma,parametric,"[6.47215, 0.0, 1.730913]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),11.2027,11.2027,0.0,4.3806,4.4035
+Rabu-S3,Karcis,122,gamma,parametric,"[8.423093, 0.0, 1.385107]",AIC terkecil di antara kandidat yang lolos KS bootstrap (alpha=0.05),11.6669,11.6669,0.0,4.0804,4.0199
+Rabu-S3,RFID,53,empirical,empirical,,tidak ada kandidat parametrik lolos KS bootstrap: dipakai distribusi empiris,12.1726,12.1726,-0.0,5.4969,5.4448

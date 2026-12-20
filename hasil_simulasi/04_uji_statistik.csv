@@ -1,0 +1,17 @@
+keluarga,pembanding,n_a,n_b,median_a,median_b,rata2_a,rata2_b,uji,statistik,p,p_ks,p_holm
+Karcis vs RFID (per sel),Selasa-S1,74,42.0,13.385,14.715,14.8476,15.3624,Mann-Whitney U,1476.0,0.6562,0.3784,1.0
+Karcis vs RFID (per sel),Selasa-S2,156,81.0,11.65,17.51,12.5359,17.4125,Mann-Whitney U,3827.5,0.0,0.0,0.0
+Karcis vs RFID (per sel),Selasa-S3,338,195.0,14.735,11.03,15.5158,14.0173,Mann-Whitney U,40822.0,0.0,0.0,0.0
+Karcis vs RFID (per sel),Rabu-S1,73,31.0,11.9,8.6,12.1945,11.9677,Mann-Whitney U,1237.5,0.4533,0.0333,1.0
+Karcis vs RFID (per sel),Rabu-S2,210,132.0,11.025,10.995,11.7477,11.2027,Mann-Whitney U,14987.5,0.2055,0.0527,0.8219
+Karcis vs RFID (per sel),Rabu-S3,122,53.0,11.39,9.08,11.6669,12.1726,Mann-Whitney U,3262.5,0.925,0.1513,1.0
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S1 Karcis,74,73.0,13.385,11.9,14.8476,12.1945,Mann-Whitney U,3421.0,0.0053,0.0346,0.0212
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S1 RFID,42,31.0,14.715,8.6,15.3624,11.9677,Mann-Whitney U,821.0,0.0584,0.0097,0.1753
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S2 Karcis,156,210.0,11.65,11.025,12.5359,11.7477,Mann-Whitney U,17150.0,0.442,0.0899,0.442
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S2 RFID,81,132.0,17.51,10.995,17.4125,11.2027,Mann-Whitney U,8111.0,0.0,0.0,0.0
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S3 Karcis,338,122.0,14.735,11.39,15.5158,11.6669,Mann-Whitney U,29725.5,0.0,0.0,0.0
+Hari A vs Hari B (sesi dan gerbang sama),Selasa vs Rabu S3 RFID,195,53.0,11.03,9.08,14.0173,12.1726,Mann-Whitney U,5848.0,0.1419,0.068,0.2839
+Antar sesi (per hari dan gerbang),Selasa Karcis,568,,,,,,Kruskal-Wallis,38.9766,0.0,,0.0
+Antar sesi (per hari dan gerbang),Selasa RFID,318,,,,,,Kruskal-Wallis,13.6449,0.0011,,0.0033
+Antar sesi (per hari dan gerbang),Rabu Karcis,405,,,,,,Kruskal-Wallis,0.5545,0.7579,,1.0
+Antar sesi (per hari dan gerbang),Rabu RFID,216,,,,,,Kruskal-Wallis,0.1962,0.9066,,1.0

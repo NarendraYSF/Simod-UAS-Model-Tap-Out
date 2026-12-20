@@ -1,0 +1,7 @@
+key,session,T,lanes_k,lanes_r,rate_per_hour,rate_source,p_rfid,n0,n_karcis,n_rfid
+Selasa-S1,1,3600.0,1,1,116.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.3621,0,74,42
+Selasa-S2,2,3600.0,1,1,237.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.3418,0,156,81
+Selasa-S3,3,3600.0,2,1,533.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.3659,0,338,195
+Rabu-S1,1,3600.0,1,1,104.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.2981,0,73,31
+Rabu-S2,2,3600.0,1,1,342.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.386,0,210,132
+Rabu-S3,3,3600.0,2,1,175.0,"turunan dari jumlah observasi (batas bawah, bukan data kedatangan)",0.3029,0,122,53
